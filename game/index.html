@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NINEFOLD PASS — The Call of Karsthold</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>NINEFOLD PASS <span>— The Call of Karsthold</span></h1>
+  <p class="tagline">9 regions · 1 quest · 3 stances · gear that opens the way</p>
+</header>
+<div id="banner" class="banner" aria-live="polite"></div>
+<main class="layout">
+  <section class="map-wrap">
+    <pre id="map" class="map" aria-label="The mountain pass, drawn in ASCII"></pre>
+  </section>
+  <aside id="hud" class="hud" aria-label="Seed, region, quest, clue and gear"></aside>
+</main>
+<section class="log-wrap">
+  <h2>THE MOUNTAIN SPEAKS</h2>
+  <div id="log" class="log" aria-live="polite"></div>
+</section>
+<footer class="credits">
+  <p>NINEFOLD PASS — an original ASCII roguelike. ASCII art original, drawn in this game; no itch.io art used, no borrowed sprites, maps or names. Built for make.fun's “When the Mountain Calls” bounty.</p>
+  <p>Arrows / HJKL walk · bump a foe to fight · 1 HOLD · 2 FLANK · 3 FEINT · E eat rations · N new run</p>
+</footer>
+<script type="module">
+  import { startGame } from './src/main.js';
+  startGame();
+</script>
+</body>
+</html>
